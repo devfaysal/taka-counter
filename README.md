@@ -17,16 +17,15 @@ https://devfaysal.github.io/taka-counter/
 - **iPhone (Safari):** Open the link once while online → tap **Share** → **Add to Home Screen**.
 - **Android (Chrome):** Open the link → tap **Menu (⋮)** → **Add to Home screen** / **Install app**.
 
-## Deploy to Cloudflare Pages
-1. Connect this GitHub repo in **Cloudflare Dashboard → Workers & Pages → Create → Pages**.
-2. Use these build settings:
-   - **Framework preset:** `None`
-   - **Build command:** *(leave empty)*
-   - **Build output directory:** `/`
-3. Deploy — Cloudflare Pages automatically serves it over HTTPS with the included `_headers` config.
+## Deploy to Cloudflare (Workers Static Assets)
+1. **Git integration:** Connect this repo in **Cloudflare Dashboard → Workers & Pages → Create** — Cloudflare reads `wrangler.jsonc` and deploys `./public` automatically over HTTPS (including `public/_headers`).
+2. **CLI:**
+   ```bash
+   npx wrangler deploy
+   ```
 
 ## Run Locally
 ```bash
-python3 -m http.server 8080
+python3 -m http.server 8080 --directory public
 ```
 Then open `http://localhost:8080` in your browser.
