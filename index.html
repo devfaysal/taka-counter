@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#006A4E">
+  <meta name="description" content="Fully offline Bangladesh banknote counter and calculator.">
+
+  <!-- iOS Home Screen / standalone web app meta -->
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Taka Counter">
+
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" type="image/svg+xml" href="icons/icon.svg">
+  <link rel="apple-touch-icon" sizes="180x180" href="icons/icon-180.png">
+  <link rel="stylesheet" href="styles.css">
+
+  <title>Taka Counter</title>
+</head>
+<body>
+  <header class="app-bar">
+    <div class="app-bar-inner">
+      <div class="app-title-group">
+        <h1 class="app-title">Taka Counter</h1>
+      </div>
+      <button type="button" id="clear-btn" class="clear-btn" disabled>Clear</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <ul id="notes-list" class="notes-list" aria-label="Bangladesh banknotes"></ul>
+  </main>
+
+  <footer class="grand-total-bar" aria-live="polite" aria-atomic="true">
+    <div class="grand-total-inner">
+      <div class="grand-total-row">
+        <div class="grand-total-meta">
+          <span class="grand-total-label">GRAND TOTAL</span>
+          <span id="total-notes" class="total-notes">Total notes: 0</span>
+        </div>
+        <div id="grand-total" class="grand-total-amount">৳0</div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
