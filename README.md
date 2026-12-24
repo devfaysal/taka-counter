@@ -3,7 +3,7 @@
 A lightweight, **fully offline** Bangladesh banknote counter and calculator built as a Progressive Web App (PWA).
 
 ## Live Demo
-https://devfaysal.github.io/taka-counter/
+https://taka-counter.ithub.com.bd/
 
 ## Features
 - All Bangladesh banknotes: `৳1000`, `৳500`, `৳200`, `৳100`, `৳50`, `৳20`, `৳10`, `৳5`, `৳2`, and `৳1`
