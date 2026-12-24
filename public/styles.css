@@ -88,6 +88,11 @@ html,
 body {
   margin: 0;
   padding: 0;
+  height: 100vh;
+  height: 100dvh;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
   background-color: var(--bg);
   color: var(--text);
   -webkit-font-smoothing: antialiased;
@@ -96,8 +101,7 @@ body {
 }
 
 .app-bar {
-  position: sticky;
-  top: 0;
+  flex-shrink: 0;
   z-index: 20;
   background-color: var(--bar-bg);
   color: var(--bar-fg);
@@ -208,9 +212,15 @@ body {
 }
 
 .container {
+  flex: 1;
+  min-height: 0;
+  width: 100%;
   max-width: var(--max-width);
   margin: 0 auto;
-  padding: 6px 12px calc(var(--bottom-bar-height) + env(safe-area-inset-bottom, 0px) + 14px);
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior: contain;
+  padding: 6px 12px 12px;
   padding-left: max(12px, env(safe-area-inset-left, 0px));
   padding-right: max(12px, env(safe-area-inset-right, 0px));
 }
@@ -313,10 +323,7 @@ body {
 }
 
 .grand-total-bar {
-  position: fixed;
-  left: 0;
-  right: 0;
-  bottom: 0;
+  flex-shrink: 0;
   z-index: 25;
   background-color: var(--surface);
   border-top: 1px solid color-mix(in srgb, var(--outline) 45%, transparent);
