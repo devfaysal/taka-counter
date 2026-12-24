@@ -17,6 +17,14 @@ https://devfaysal.github.io/taka-counter/
 - **iPhone (Safari):** Open the link once while online → tap **Share** → **Add to Home Screen**.
 - **Android (Chrome):** Open the link → tap **Menu (⋮)** → **Add to Home screen** / **Install app**.
 
+## Deploy to Cloudflare Pages
+1. Connect this GitHub repo in **Cloudflare Dashboard → Workers & Pages → Create → Pages**.
+2. Use these build settings:
+   - **Framework preset:** `None`
+   - **Build command:** *(leave empty)*
+   - **Build output directory:** `/`
+3. Deploy — Cloudflare Pages automatically serves it over HTTPS with the included `_headers` config.
+
 ## Run Locally
 ```bash
 python3 -m http.server 8080
